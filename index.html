@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elif'in Dünyası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- RESİM GALERİ MODAL -->
+<div id="imgModal" class="img-modal">
+  <span id="imgModalClose" class="img-modal-close">×</span>
+  <img id="imgModalImg" class="img-modal-img" alt="Büyük görsel">
+</div>
+
+<body>
+  <header>
+    <h1>🌸 Elif'in Dünyası 🌸</h1>
+    <nav>
+      <a href="#">Anasayfa</a>
+    </nav>
+    <button id="themeToggle">🌙 Tema Değiştir</button>
+  </header>
+
+  <main>
+   <section class="categories">
+    <h2>📚 Kategoriler</h2>
+    <div class="category-buttons">
+     <button class="category-btn" data-category="gezi">🌍 Gezi</button>
+     <button class="category-btn" data-category="muzik">🎵 Müzik</button>
+     <button class="category-btn" data-category="film">🎬 Film</button>
+     <button class="category-btn" data-category="gunluk">📔 Günlük</button>
+    </div>
+
+    <div id="categoryPosts">
+     <p>Bir kategori seçerek yazıları görüntüleyin.</p>
+    </div>
+   </section>
+ 
+   <section class="blog-post">
+    <h2>İlk Yazım: Merhaba Dünya!</h2>
+    <p>Bu benim kişisel blog projemin ilk gönderisi 💫 HTML ve CSS ile başlıyoruz!</p>
+
+    <div class="like-section">
+      <button id="likeBtn">❤️ Beğen</button>
+      <span id="likeCount">0 Beğeni</span>
+    </div>
+
+    <div class="comment-section">
+      <h3>Yorumlar</h3>
+      <ul id="commentList"></ul>
+
+      <textarea id="commentInput" placeholder="Yorumunuzu yazın..."></textarea><br>
+      <button id="commentBtn">Yorumu Gönder</button>
+    </div>
+   </section>
+
+   <section class="login-section">
+    <h2>🔐 Kullanıcı Girişi</h2>
+    <input type="text" id="username" placeholder="Kullanıcı Adı">
+    <input type="password" id="password" placeholder="Şifre">
+    <button id="loginBtn">Giriş Yap</button>
+
+    <p id="loginMessage"></p>
+   </section>
+
+   <section class="admin-panel">
+    <h2>⚙️ Yönetici Paneli</h2>
+    <p>Yeni yazı eklemek için kategoriyi seçin, içeriği yazın ve fotoğraf ekleyin:</p>
+
+    <select id="categorySelect">
+     <option value="gezi">Gezi</option>
+     <option value="muzik">Müzik</option>
+     <option value="film">Film</option>
+     <option value="gunluk">Günlük</option>
+    </select>
+
+    <input type="text" id="newPostInput" placeholder="Yeni yazı başlığı..."><br>
+    <input type="file" id="imageInput" accept="image/*"><br>
+    <img id="previewImage" style="display:none; max-width:200px; border-radius:10px; margin-top:10px;">
+    <br>
+    <textarea id="newPostDescription" placeholder="Yazının içeriğini buraya yazın..." rows="4"></textarea><br>
+    <button id="addPostBtn">Yazıyı Ekle</button>
+   </section>
+
+
+  </main>
+
+  <section class="contact-section">
+   <h2>📩 İletişim</h2>
+
+   <input type="text" id="contactName" placeholder="Adınız">
+   <input type="email" id="contactEmail" placeholder="E-posta">
+   <textarea id="contactMessage" placeholder="Mesajınız..." rows="4"></textarea>
+
+   <button id="contactBtn">Mesaj Gönder</button>
+   <p id="contactInfo"></p>
+   </section>
+
+  <footer>
+    <p>© 2025 Elif Beller | Tüm hakları saklıdır.</p>
+  </footer>
+
+  <!-- Firebase module dosyası -->
+  <script type="module" src="firebase.js"></script>
+
+  <!-- Normal script -->
+  <script type="module" src="script.js"></script>
+
+
+</body>
+</html>
