@@ -1,3 +1,4 @@
+Video linki : https://youtu.be/IZ3jBUSAA0A?si=GulMkBPJrRFfACs-
 # Elif'in Dünyası
 Kişisel blog projem. HTML, CSS, JavaScript ve Firebase kullanıldı.
 
